@@ -1,0 +1,11 @@
+# Hasil generator lokal
+hasil-prompt.md
+
+# File sementara Python
+__pycache__/
+*.pyc
+.venv/
+
+# File sistem OS
+.DS_Store
+Thumbs.db
